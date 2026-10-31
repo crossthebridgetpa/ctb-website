@@ -647,6 +647,7 @@
     .newsletter-form button.btn-primary { border: 0; cursor: pointer; font-family: inherit; }
     .newsletter-form button.btn-primary:disabled { opacity: 0.6; cursor: default; transform: none; }
     .newsletter-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+    .newsletter-ts { display: flex; justify-content: center; }
     .newsletter-status { min-height: 1.5em; margin-top: 16px; font-size: 0.95rem; color: var(--muted); }
     .newsletter-status.ok { color: var(--green); font-weight: 600; }
     .newsletter-status.err { color: #9a3b2e; }
@@ -1032,6 +1033,7 @@
       <div class="newsletter-hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
       <button type="submit" class="btn-primary">Subscribe</button>
     </form>
+    <div class="newsletter-ts" id="newsletterTs"></div>
     <p class="newsletter-status" id="newsletterStatus" role="status" aria-live="polite"></p>
     <p class="newsletter-fine">Free. Published by Cross The Bridge with Nashville Automation Co. Unsubscribe in one click. <a href="https://artificialtimes.ai" target="_blank" rel="noopener">See past issues</a>.</p>
   </div>
@@ -1101,8 +1103,36 @@
   var status = document.getElementById('newsletterStatus');
   var btn = form.querySelector('button');
   var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  // Cloudflare Turnstile (same widget as artificialtimes.ai): the subscribe endpoint
+  // rejects any signup without a fresh token. Hidden unless Cloudflare needs a click.
+  var tsId = null, tsToken = '';
+  window.ctbTsInit = function () {
+    if (tsId !== null || !window.turnstile) return;
+    tsId = window.turnstile.render('#newsletterTs', {
+      sitekey: '0x4AAAAAAFuKSBaPtk5URaL0',
+      appearance: 'interaction-only',
+      callback: function (t) { tsToken = t; },
+      'expired-callback': function () { tsToken = ''; },
+      'error-callback': function () { tsToken = ''; }
+    });
+  };
+  function waitForToken(tries) {
+    if (tsToken || tries <= 0) return Promise.resolve(tsToken);
+    return new Promise(function (res) { setTimeout(res, 250); }).then(function () { return waitForToken(tries - 1); });
+  }
+  function fail(text) {
+    btn.disabled = false;
+    btn.textContent = 'Subscribe';
+    status.className = 'newsletter-status err';
+    status.textContent = text;
+    tsToken = '';
+    if (tsId !== null) window.turnstile.reset(tsId);
+  }
+
   form.addEventListener('submit', function (e) {
     e.preventDefault();
+    if (btn.disabled) return;
     var email = form.elements.email.value.trim();
     if (!EMAIL_RE.test(email)) {
       status.className = 'newsletter-status err';
@@ -1113,25 +1143,33 @@
     btn.textContent = 'Subscribing...';
     status.className = 'newsletter-status';
     status.textContent = '';
-    // Form-encoded POST is a CORS-safelisted request type, so no preflight is needed.
-    fetch('https://artificialtimes.ai/api/subscribe', {
-      method: 'POST',
-      headers: { 'content-type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams({ email: email, website: form.elements.website.value, source: 'crossthebridge' }).toString()
-    }).then(function (r) {
-      if (!r.ok) throw new Error('HTTP ' + r.status);
-      form.style.display = 'none';
-      status.className = 'newsletter-status ok';
-      status.textContent = "You're in. Watch your inbox for The Artificial Times on Monday.";
-      if (window.umami) window.umami.track('newsletter-subscribed');
+    // The check normally finishes before an address is typed; wait up to 10s if it has not.
+    waitForToken(40).then(function (token) {
+      if (!token) {
+        fail(window.turnstile
+          ? 'Verification did not finish. Reload the page and try again.'
+          : 'The verification check did not load. If an ad blocker is on, allow challenges.cloudflare.com and reload.');
+        return;
+      }
+      tsToken = '';
+      // Form-encoded POST is a CORS-safelisted request type, so no preflight is needed.
+      return fetch('https://artificialtimes.ai/api/subscribe', {
+        method: 'POST',
+        headers: { 'content-type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams({ email: email, website: form.elements.website.value, source: 'crossthebridge', turnstile_token: token }).toString()
+      }).then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        form.style.display = 'none';
+        status.className = 'newsletter-status ok';
+        status.textContent = "You're in. Watch your inbox for The Artificial Times on Monday.";
+        if (window.umami) window.umami.track('newsletter-subscribed');
+      });
     }).catch(function () {
-      btn.disabled = false;
-      btn.textContent = 'Subscribe';
-      status.className = 'newsletter-status err';
-      status.textContent = 'That did not go through. Try again, or email wesley@crossthebridge.io.';
+      fail('That did not go through. Try again, or email wesley@crossthebridge.io.');
     });
   });
 })();
 </script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?onload=ctbTsInit&render=explicit" async defer></script>
 </body>
 </html>
