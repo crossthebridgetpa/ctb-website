@@ -31,47 +31,124 @@
     @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url(/fonts/inter-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
   </style>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "ProfessionalService",
-        "@id": "https://www.crossthebridge.io/#org",
-        "name": "Cross The Bridge",
-        "url": "https://www.crossthebridge.io/",
-        "description": "AI implementation agency that builds, trains, and maintains AI agents for Tampa Bay businesses.",
-        "areaServed": "Tampa Bay, FL",
-        "priceRange": "$499 audit, $1,500-$2,000/mo concierge",
-        "email": "wesley@crossthebridge.io",
-        "image": "https://www.crossthebridge.io/wesley-headshot.jpg",
-        "founder": { "@id": "https://www.crossthebridge.io/#wesley" },
-        "knowsAbout": ["AI agents", "business workflow automation", "AI audits"],
-        "sameAs": [
-          "https://github.com/crossthebridgetpa",
-          "https://www.linkedin.com/in/twesleytpa/"
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.crossthebridge.io/#org",
+      "name": "Cross The Bridge",
+      "url": "https://www.crossthebridge.io/",
+      "description": "AI implementation agency that builds, trains, and maintains AI agents for Tampa Bay businesses.",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Tampa"
+        },
+        {
+          "@type": "City",
+          "name": "Brandon"
+        },
+        {
+          "@type": "City",
+          "name": "Riverview"
+        },
+        {
+          "@type": "City",
+          "name": "Apollo Beach"
+        },
+        {
+          "@type": "City",
+          "name": "St. Petersburg"
+        },
+        {
+          "@type": "City",
+          "name": "St Pete Beach"
+        },
+        {
+          "@type": "City",
+          "name": "Clearwater"
+        },
+        {
+          "@type": "City",
+          "name": "Clearwater Beach"
+        },
+        {
+          "@type": "City",
+          "name": "Sarasota"
+        },
+        {
+          "@type": "City",
+          "name": "Bradenton"
+        },
+        {
+          "@type": "City",
+          "name": "Brooksville"
+        },
+        {
+          "@type": "City",
+          "name": "Dade City"
+        }
+      ],
+      "priceRange": "$499 audit, $1,500-$2,000/mo concierge",
+      "email": "wesley@crossthebridge.io",
+      "image": "https://www.crossthebridge.io/wesley-headshot.jpg",
+      "founder": {
+        "@id": "https://www.crossthebridge.io/#wesley"
       },
-      {
-        "@type": "Person",
-        "@id": "https://www.crossthebridge.io/#wesley",
-        "name": "Wesley Schlemmer",
-        "jobTitle": "Founder",
-        "worksFor": { "@id": "https://www.crossthebridge.io/#org" },
-        "image": "https://www.crossthebridge.io/wesley-headshot.jpg",
-        "sameAs": [
-          "https://www.linkedin.com/in/twesleytpa/",
-          "https://wesleyschlemmer.com/"
-        ]
+      "knowsAbout": [
+        "AI agents",
+        "business workflow automation",
+        "AI audits"
+      ],
+      "sameAs": [
+        "https://github.com/crossthebridgetpa",
+        "https://www.linkedin.com/in/twesleytpa/",
+        "https://maps.google.com/maps?cid=6971061592404401121",
+        "https://wesleyschlemmer.com"
+      ],
+      "alternateName": "Cross the Bridge Consulting",
+      "telephone": "+1-813-708-6855",
+      "hasMap": "https://maps.google.com/maps?cid=6971061592404401121"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.crossthebridge.io/#wesley",
+      "name": "Wesley Schlemmer",
+      "jobTitle": "Founder",
+      "worksFor": {
+        "@id": "https://www.crossthebridge.io/#org"
       },
-      {
-        "@type": "WebSite",
-        "@id": "https://www.crossthebridge.io/#website",
-        "name": "Cross The Bridge",
-        "url": "https://www.crossthebridge.io/",
-        "publisher": { "@id": "https://www.crossthebridge.io/#org" }
+      "image": "https://www.crossthebridge.io/wesley-headshot.jpg",
+      "sameAs": [
+        "https://www.linkedin.com/in/twesleytpa/",
+        "https://wesleyschlemmer.com/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.crossthebridge.io/#website",
+      "name": "Cross The Bridge",
+      "url": "https://www.crossthebridge.io/",
+      "publisher": {
+        "@id": "https://www.crossthebridge.io/#org"
       }
-    ]
-  }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.crossthebridge.io/#webpage",
+      "url": "https://www.crossthebridge.io/",
+      "name": "Cross The Bridge | AI That Actually Works For Your Business",
+      "dateModified": "2026-12-07",
+      "isPartOf": {
+        "@id": "https://www.crossthebridge.io/#website"
+      },
+      "publisher": {
+        "@id": "https://www.crossthebridge.io/#org"
+      }
+    }
+  ]
+}
   </script>
   <script defer src="https://umami.crossthebridge.io/script.js" data-website-id="e3ac4078-defa-46e1-bca2-667982b5a24e" data-domains="crossthebridge.io,www.crossthebridge.io"></script>
   <style>
@@ -767,6 +844,29 @@
       .nav-logo { font-size: 0.95rem; }
       .btn-nav { padding: 10px 10px; font-size: 0.8rem !important; }
     }
+  
+    /* SITE FOOTER (Compare column) */
+    footer.site-footer { display: block; padding: 56px 48px 32px; text-align: left; }
+    .site-footer .footer-grid { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 1.2fr 1fr; gap: 56px; align-items: start; }
+    .site-footer .footer-brand { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+    .site-footer .footer-links { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+    .site-footer .footer-phone { color: rgba(247, 243, 236, 0.85); font-weight: 600; font-size: 0.95rem; }
+    .site-footer .footer-heading {
+      display: flex; align-items: center; gap: 10px;
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+      color: rgba(247, 243, 236, 0.85);
+      padding-bottom: 12px; margin-bottom: 14px;
+      border-bottom: 1px solid rgba(247, 243, 236, 0.18);
+    }
+    .site-footer .footer-heading::before { content: ''; width: 10px; height: 10px; background: var(--gold); flex: none; }
+    .site-footer .footer-compare ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .site-footer .footer-compare a { font-size: 0.9rem; color: rgba(247, 243, 236, 0.7); }
+    .site-footer .footer-compare a:hover { color: rgba(247, 243, 236, 0.95); }
+    .site-footer .footer-bottom { max-width: 1080px; margin: 36px auto 0; padding-top: 20px; border-top: 1px solid rgba(247, 243, 236, 0.12); font-size: 0.8rem; text-align: left; }
+    @media (max-width: 768px) {
+      footer.site-footer { padding: 44px 24px 28px; text-align: left; }
+      .site-footer .footer-grid { grid-template-columns: 1fr; gap: 36px; }
+    }
   </style>
 </head>
 <body>
@@ -953,6 +1053,7 @@
         </div>
       </div>
     </div>
+    <p style="text-align:center;margin-top:32px;"><a href="/case-studies/commercial-roof-estimating" class="pricing-more" data-umami-event="testimonials-case-study">Read the commercial roof estimating case study</a></p>
   </div>
 </section>
 
@@ -1055,18 +1156,34 @@
 </main>
 
 <!-- FOOTER -->
-<footer>
-  <a href="#" class="footer-logo">Cross The Bridge</a>
-  <div class="footer-links">
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="/" class="footer-logo">Cross The Bridge</a>
+      <a href="tel:+18137086855" class="footer-phone">(813) 708-6855</a>
+      <div class="footer-links">
     <a href="#how">How It Works</a>
     <a href="#pricing">Pricing</a>
+    <a href="/about">About</a>
     <a href="#founder">About Wesley</a>
     <a href="#newsletter">Newsletter</a>
     <!--email_off--><a href="mailto:wesley@crossthebridge.io" data-umami-event="footer-email">wesley@crossthebridge.io</a><!--/email_off-->
     <a href="/ai-consulting-tampa">AI consulting in Tampa</a>
     <a href="/sms-terms">SMS Terms &amp; Privacy</a>
+      </div>
+    </div>
+    <div class="footer-compare">
+      <p class="footer-heading">Compare</p>
+      <ul>
+        <li><a href="/compare/chatgpt-vs-claude-vs-gemini">ChatGPT vs. Claude vs. Gemini</a></li>
+        <li><a href="/compare/zapier-vs-make-vs-n8n">Zapier vs. Make vs. n8n</a></li>
+        <li><a href="/compare/ai-consultant-vs-in-house-hire">AI Consultant vs. In-House Hire</a></li>
+        <li><a href="/compare/done-for-you-vs-done-with-you-ai">Done-For-You vs. Done-With-You AI</a></li>
+      </ul>
+    </div>
   </div>
-  <span style="font-size:0.8rem;">© 2026 Cross The Bridge · Tampa Bay, FL</span>
+  <div class="footer-bottom">&copy; 2026 Cross The Bridge &middot; Tampa Bay, FL</div>
 </footer>
 
 <script>

@@ -9,9 +9,23 @@ Founded and run by Wesley Schlemmer (Founder, Cross The Bridge — Tampa Bay, FL
 - Discovery & AI Audit: $499, one time. Maps your top time sinks and workflows, 3-5 specific tool recommendations with pricing, prioritized implementation roadmap, estimated time savings per recommendation, and an AI search check of your website. Full process, interview questions, and report contents: https://www.crossthebridge.io/audit
 - AI Search Check: free for Tampa Bay businesses. A review of whether ChatGPT, Claude, Meta AI and Perplexity can read a business website, delivered by email as a short fix list. Request it with an email address and website at https://www.crossthebridge.io/ai-search-check
 - AI consulting in Tampa: https://www.crossthebridge.io/ai-consulting-tampa . A page on what AI consulting from Cross The Bridge covers, how the audit and the AI Concierge work, and pricing for Tampa Bay businesses.
+- About Cross The Bridge: https://www.crossthebridge.io/about . The company, the founder, who we work with, and where we work in the Tampa Bay area.
 - AI Concierge: $1,500-2,000/month, no long-term contract. Two 45-minute done-with-you Zoom sessions a month, side by side with the owner, turning manual processes into Claude skills. The client owns everything.
 
 No long-term contracts.
+
+## Compare
+
+Plain comparisons for small businesses. Each page opens with a table, lists its sources, and says when the alternative is the better choice. Prices checked December 7, 2026.
+
+- ChatGPT vs. Claude vs. Gemini: https://www.crossthebridge.io/compare/chatgpt-vs-claude-vs-gemini . Business plan prices per seat, seat limits, and who each one fits.
+- Zapier vs. Make vs. n8n: https://www.crossthebridge.io/compare/zapier-vs-make-vs-n8n . How each automation platform bills, with entry prices.
+- AI Consultant vs. In-House Hire: https://www.crossthebridge.io/compare/ai-consultant-vs-in-house-hire . The AI Concierge for a year against BLS wage data for the Tampa-St. Petersburg-Clearwater area (May 2025).
+- Done-For-You vs. Done-With-You AI: https://www.crossthebridge.io/compare/done-for-you-vs-done-with-you-ai . Agency build, the AI Concierge, and doing it yourself.
+
+## Case study
+
+- Commercial roof estimating: https://www.crossthebridge.io/case-studies/commercial-roof-estimating . A commercial roofing inspection company went from bids that took days to bids that take hours, with the math checked. Source: the client's public Google review.
 
 ## Who we work with
 
@@ -30,7 +44,10 @@ Owner-operated businesses in Tampa Bay and beyond:
 
 ## Contact
 
+- Phone: (813) 708-6855
 - Email: wesley@crossthebridge.io
+- Google Business Profile (Cross the Bridge Consulting): https://maps.google.com/maps?cid=6971061592404401121
+- Service area: Tampa, Brandon, Riverview, Apollo Beach, St. Petersburg, St Pete Beach, Clearwater, Clearwater Beach, Sarasota, Bradenton, Brooksville, Dade City
 - Book a free 15-minute discovery call: https://app.usemotion.com/meet/crossthebridge/intro?d=15
 - Website: https://www.crossthebridge.io/
 - What goes into the AI audit: https://www.crossthebridge.io/audit
