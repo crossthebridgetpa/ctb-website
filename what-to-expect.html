@@ -564,6 +564,29 @@
     @media (max-width: 768px) {
       .prep-layout { grid-template-columns: 1fr; gap: 32px; }
     }
+  
+    /* SITE FOOTER (Compare column) */
+    footer.site-footer { display: block; padding: 56px 48px 32px; text-align: left; }
+    .site-footer .footer-grid { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 1.2fr 1fr; gap: 56px; align-items: start; }
+    .site-footer .footer-brand { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+    .site-footer .footer-links { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+    .site-footer .footer-phone { color: rgba(247, 243, 236, 0.85); font-weight: 600; font-size: 0.95rem; }
+    .site-footer .footer-heading {
+      display: flex; align-items: center; gap: 10px;
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+      color: rgba(247, 243, 236, 0.85);
+      padding-bottom: 12px; margin-bottom: 14px;
+      border-bottom: 1px solid rgba(247, 243, 236, 0.18);
+    }
+    .site-footer .footer-heading::before { content: ''; width: 10px; height: 10px; background: var(--gold); flex: none; }
+    .site-footer .footer-compare ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .site-footer .footer-compare a { font-size: 0.9rem; color: rgba(247, 243, 236, 0.7); }
+    .site-footer .footer-compare a:hover { color: rgba(247, 243, 236, 0.95); }
+    .site-footer .footer-bottom { max-width: 1080px; margin: 36px auto 0; padding-top: 20px; border-top: 1px solid rgba(247, 243, 236, 0.12); font-size: 0.8rem; text-align: left; }
+    @media (max-width: 768px) {
+      footer.site-footer { padding: 44px 24px 28px; text-align: left; }
+      .site-footer .footer-grid { grid-template-columns: 1fr; gap: 36px; }
+    }
   </style>
 </head>
 <body>
@@ -746,14 +769,30 @@
 </main>
 
 <!-- FOOTER -->
-<footer>
-  <a href="/" class="footer-logo">Cross The Bridge</a>
-  <div class="footer-links">
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="/" class="footer-logo">Cross The Bridge</a>
+      <a href="tel:+18137086855" class="footer-phone">(813) 708-6855</a>
+      <div class="footer-links">
     <a href="/">Home</a>
+    <a href="/about">About</a>
     <!--email_off--><a href="mailto:wesley@crossthebridge.io" data-umami-event="wte-footer-email">wesley@crossthebridge.io</a><!--/email_off-->
     <a href="/sms-terms">SMS Terms &amp; Privacy</a>
+      </div>
+    </div>
+    <div class="footer-compare">
+      <p class="footer-heading">Compare</p>
+      <ul>
+        <li><a href="/compare/chatgpt-vs-claude-vs-gemini">ChatGPT vs. Claude vs. Gemini</a></li>
+        <li><a href="/compare/zapier-vs-make-vs-n8n">Zapier vs. Make vs. n8n</a></li>
+        <li><a href="/compare/ai-consultant-vs-in-house-hire">AI Consultant vs. In-House Hire</a></li>
+        <li><a href="/compare/done-for-you-vs-done-with-you-ai">Done-For-You vs. Done-With-You AI</a></li>
+      </ul>
+    </div>
   </div>
-  <span style="font-size:0.8rem;">&copy; 2026 Cross The Bridge &middot; Tampa Bay, FL</span>
+  <div class="footer-bottom">&copy; 2026 Cross The Bridge &middot; Tampa Bay, FL</div>
 </footer>
 
 </body>
