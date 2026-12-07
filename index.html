@@ -175,10 +175,13 @@
       font-family: 'Inter', sans-serif;
       background: var(--cream);
       color: var(--charcoal);
-      font-size: 16px;
+      font-size: 18px;
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
+
+    h1, h2, h3 { text-wrap: balance; }
+    .hero-sub, .lead { text-wrap: pretty; }
 
     /* ── NAV ── */
     nav {
@@ -200,7 +203,7 @@
     .nav-logo span { color: var(--green); }
     .nav-links { display: flex; align-items: center; gap: 36px; }
     .nav-links a {
-      font-size: 0.875rem;
+      font-size: 0.9375rem;
       color: var(--muted);
       text-decoration: none;
       font-weight: 500;
@@ -217,7 +220,7 @@
       min-height: 44px;
       padding: 10px 22px;
       border-radius: 6px;
-      font-size: 0.875rem !important;
+      font-size: 0.9375rem !important;
       font-weight: 600 !important;
       transition: background 0.2s !important;
     }
@@ -255,29 +258,14 @@
       position: relative; z-index: 1;
       max-width: 780px; padding: 0 24px;
     }
-    .hero-eyebrow {
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--green);
-      margin-bottom: 24px;
-      padding: 6px 14px;
-      background: rgba(45, 74, 62, 0.08);
-      border-radius: 20px;
-    }
     .hero h1 {
       font-family: 'Playfair Display', serif;
+      font-weight: 400;
       font-size: clamp(2.4rem, 5.5vw, 4rem);
       line-height: 1.15;
       letter-spacing: -0.02em;
       color: var(--charcoal);
       margin-bottom: 24px;
-    }
-    .hero h1 em {
-      font-style: italic;
-      color: var(--green);
     }
     .hero-sub {
       font-size: 1.125rem;
@@ -292,7 +280,7 @@
       color: var(--cream);
       padding: 16px 36px;
       border-radius: 7px;
-      font-size: 1rem;
+      font-size: 17px;
       font-weight: 600;
       text-decoration: none;
       transition: background 0.2s, transform 0.15s;
@@ -304,7 +292,7 @@
       color: var(--charcoal);
       padding: 16px 36px;
       border-radius: 7px;
-      font-size: 1rem;
+      font-size: 17px;
       font-weight: 500;
       text-decoration: none;
       border: 1.5px solid var(--cream-border);
@@ -312,14 +300,6 @@
       display: inline-block;
     }
     .btn-secondary:hover { border-color: var(--charcoal-mid); }
-    .hero-trust {
-      margin-top: 64px;
-      font-size: 0.8rem;
-      letter-spacing: 0.06em;
-      color: var(--muted);
-      text-transform: uppercase;
-    }
-
     /* ── SOCIAL PROOF STRIP ── */
     .proof-strip {
       background: var(--green-dark);
@@ -330,7 +310,7 @@
     .proof-item {
       display: flex; align-items: center; gap: 12px;
       color: rgba(247, 243, 236, 0.7);
-      font-size: 0.875rem;
+      font-size: 1rem;
       font-weight: 500;
     }
     .proof-item strong {
@@ -346,25 +326,17 @@
     /* ── SECTIONS ── */
     section { padding: 96px 48px; }
     .section-inner { max-width: 1080px; margin: 0 auto; }
-    .section-label {
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--green);
-      margin-bottom: 16px;
-      display: block;
-    }
     h2 {
       font-family: 'Playfair Display', serif;
+      font-weight: 400;
       font-size: clamp(1.8rem, 3.5vw, 2.8rem);
       line-height: 1.2;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.015em;
       color: var(--charcoal);
       margin-bottom: 20px;
     }
     .lead {
-      font-size: 1.1rem;
+      font-size: 1.125rem;
       color: var(--muted);
       max-width: 600px;
       line-height: 1.75;
@@ -386,7 +358,7 @@
       border-radius: 10px;
       padding: 20px 24px;
       box-shadow: 0 1px 3px rgba(28, 26, 22, 0.06);
-      font-size: 0.9rem;
+      font-size: 17px;
       color: var(--charcoal-mid);
       position: relative;
       padding-left: 44px;
@@ -404,7 +376,6 @@
       background: var(--green-dark);
       color: var(--cream);
     }
-    .how-it-works .section-label { color: var(--gold); }
     .how-it-works h2 { color: var(--white); }
     .how-it-works .lead { color: rgba(247, 243, 236, 0.65); }
     .steps {
@@ -426,14 +397,14 @@
       margin-bottom: 16px;
     }
     .step-title {
-      font-size: 1.05rem;
+      font-size: 1.25rem;
       font-weight: 600;
       color: var(--white);
       margin-bottom: 10px;
     }
     .step-desc {
-      font-size: 0.9rem;
-      color: rgba(247, 243, 236, 0.6);
+      font-size: 17px;
+      color: rgba(247, 243, 236, 0.75);
       line-height: 1.65;
     }
     .step-connector {
@@ -470,13 +441,15 @@
       margin-bottom: 18px;
     }
     .who-card h3 {
-      font-size: 1rem;
-      font-weight: 600;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.375rem;
+      letter-spacing: -0.01em;
+      font-weight: 400;
       margin-bottom: 8px;
       color: var(--charcoal);
     }
     .who-card p {
-      font-size: 0.875rem;
+      font-size: 17px;
       color: var(--muted);
       line-height: 1.6;
     }
@@ -503,7 +476,7 @@
       margin-bottom: 8px;
     }
     .result-label {
-      font-size: 0.875rem;
+      font-size: 17px;
       color: var(--muted);
       font-weight: 500;
     }
@@ -527,10 +500,10 @@
     }
     .testimonial-card:last-child { grid-column: 1 / -1; max-width: 620px; margin: 0 auto; }
     .testimonial-quote {
-      font-size: 0.95rem;
+      font-size: 17px;
       color: var(--charcoal-mid);
       line-height: 1.75;
-      font-style: italic;
+      font-style: normal;
     }
     .testimonial-quote p + p { margin-top: 14px; }
     .testimonial-author {
@@ -540,11 +513,11 @@
     .testimonial-name {
       font-weight: 700;
       color: var(--charcoal);
-      font-size: 0.9rem;
+      font-size: 1rem;
     }
     .testimonial-role {
       color: var(--muted);
-      font-size: 0.8rem;
+      font-size: 0.875rem;
       margin-top: 2px;
     }
 
@@ -568,18 +541,9 @@
       color: var(--cream);
       box-shadow: 0 12px 40px rgba(45, 74, 62, 0.3);
     }
-    .pricing-tag {
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--green);
-      margin-bottom: 10px;
-      display: block;
-    }
-    .pricing-card.featured .pricing-tag { color: var(--gold-light); }
     .pricing-card h3 {
       font-family: 'Playfair Display', serif;
+      font-weight: 400;
       font-size: 1.5rem;
       margin-bottom: 6px;
     }
@@ -593,7 +557,7 @@
     }
     .pricing-card.featured .pricing-price { color: var(--gold-light); }
     .pricing-period {
-      font-size: 0.85rem;
+      font-size: 0.9375rem;
       color: var(--muted);
       margin-bottom: 28px;
     }
@@ -604,7 +568,7 @@
     }
     .pricing-features li {
       text-align: left;
-      font-size: 0.875rem;
+      font-size: 17px;
       color: var(--charcoal-mid);
       padding: 7px 0;
       border-bottom: 1px solid var(--cream-border);
@@ -620,7 +584,7 @@
       display: block; text-align: center;
       padding: 14px;
       border-radius: 7px;
-      font-size: 0.925rem;
+      font-size: 17px;
       font-weight: 600;
       text-decoration: none;
       transition: background 0.2s;
@@ -638,7 +602,7 @@
     .pricing-more {
       display: block; text-align: center;
       margin-top: 14px;
-      font-size: 0.85rem;
+      font-size: 1rem;
       font-weight: 500;
       color: var(--green);
       text-decoration: underline;
@@ -664,18 +628,19 @@
     }
     .founder-name {
       font-family: 'Playfair Display', serif;
+      font-weight: 400;
       font-size: 1.5rem;
       margin-bottom: 4px;
     }
     .founder-title {
-      font-size: 0.875rem;
+      font-size: 0.9375rem;
       color: var(--green);
       font-weight: 600;
       letter-spacing: 0.04em;
       margin-bottom: 24px;
     }
     .founder-bio {
-      font-size: 1rem;
+      font-size: 18px;
       color: var(--charcoal-mid);
       line-height: 1.8;
       max-width: 620px;
@@ -692,7 +657,7 @@
       gap: 7px;
       padding: 8px 16px;
       border-radius: 6px;
-      font-size: 0.8rem;
+      font-size: 0.875rem;
       font-weight: 600;
       text-decoration: none;
       border: 1.5px solid var(--cream-border);
@@ -718,17 +683,17 @@
       background: var(--white);
       color: var(--charcoal);
       font: inherit;
-      font-size: 1rem;
+      font-size: 17px;
     }
     .newsletter-form input[type="email"]:focus { outline: 2px solid var(--green); outline-offset: 1px; }
     .newsletter-form button.btn-primary { border: 0; cursor: pointer; font-family: inherit; }
     .newsletter-form button.btn-primary:disabled { opacity: 0.6; cursor: default; transform: none; }
     .newsletter-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
     .newsletter-ts { display: flex; justify-content: center; }
-    .newsletter-status { min-height: 1.5em; margin-top: 16px; font-size: 0.95rem; color: var(--muted); }
+    .newsletter-status { min-height: 1.5em; margin-top: 16px; font-size: 1.0625rem; color: var(--muted); }
     .newsletter-status.ok { color: var(--green); font-weight: 600; }
     .newsletter-status.err { color: #9a3b2e; }
-    .newsletter-fine { margin-top: 6px; font-size: 0.85rem; color: var(--muted); }
+    .newsletter-fine { margin-top: 6px; font-size: 1rem; color: var(--muted); }
     .newsletter-fine a { color: var(--green); }
 
     /* ── FINAL CTA ── */
@@ -739,7 +704,6 @@
     }
     .final-cta h2 { color: var(--white); margin-bottom: 16px; }
     .final-cta .lead { color: rgba(247,243,236,0.6); margin: 0 auto 44px; }
-    .final-cta .section-label { color: var(--gold); }
 
     /* ── FOOTER ── */
     footer {
@@ -759,12 +723,30 @@
       text-decoration: none;
     }
     footer a {
-      color: rgba(247, 243, 236, 0.5);
+      color: rgba(247, 243, 236, 0.6);
       text-decoration: none;
-      font-size: 0.85rem;
+      font-size: 0.9375rem;
     }
     footer a:hover { color: rgba(247, 243, 236, 0.9); }
     .footer-links { display: flex; gap: 28px; flex-wrap: wrap; }
+
+    /* ── PRESS (:active) STATES ── */
+    .btn-nav:active { background: var(--green-dark) !important; transform: translateY(1px) scale(0.98); }
+    .btn-primary:active { background: var(--green-dark); transform: translateY(1px) scale(0.98); }
+    .btn-secondary:active { background: var(--cream-card); border-color: var(--charcoal); transform: translateY(1px) scale(0.98); }
+    .btn-pricing:active { transform: translateY(1px) scale(0.98); }
+    .btn-pricing-outline:active { background: var(--cream-border); }
+    .btn-pricing-solid:active { background: var(--gold-light); filter: brightness(0.92); }
+    .pricing-more:active { color: var(--green-dark); transform: translateY(1px); }
+    .founder-social a:active { background: rgba(45,74,62,0.12); transform: translateY(1px) scale(0.98); }
+    .nav-toggle:active { background: var(--cream-border); transform: scale(0.96); }
+    .newsletter-form button.btn-primary:disabled:active { transform: none; }
+    .btn-nav, .btn-primary, .btn-secondary, .btn-pricing, .pricing-more, .founder-social a, .nav-toggle { transition-property: background, border-color, color, transform, filter, box-shadow; transition-duration: 0.15s; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+      .btn-nav:active, .btn-primary:active, .btn-secondary:active, .btn-pricing:active, .pricing-more:active, .founder-social a:active, .nav-toggle:active { transform: none; }
+    }
 
     /* ── BRIDGE DECORATION ── */
     .bridge-divider {
@@ -783,6 +765,7 @@
     @media (max-width: 768px) {
       nav { padding: 0 20px; }
       .nav-right { gap: 12px; }
+      .nav-long { display: none; }
       .nav-toggle {
         display: inline-flex; align-items: center; justify-content: center;
         width: 44px; height: 44px; padding: 0;
@@ -850,19 +833,19 @@
     .site-footer .footer-grid { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 1.2fr 1fr; gap: 56px; align-items: start; }
     .site-footer .footer-brand { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
     .site-footer .footer-links { display: flex; flex-wrap: wrap; gap: 10px 24px; }
-    .site-footer .footer-phone { color: rgba(247, 243, 236, 0.85); font-weight: 600; font-size: 0.95rem; }
+    .site-footer .footer-phone { color: rgba(247, 243, 236, 0.85); font-weight: 600; font-size: 1rem; }
     .site-footer .footer-heading {
       display: flex; align-items: center; gap: 10px;
-      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+      font-size: 0.875rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
       color: rgba(247, 243, 236, 0.85);
       padding-bottom: 12px; margin-bottom: 14px;
       border-bottom: 1px solid rgba(247, 243, 236, 0.18);
     }
     .site-footer .footer-heading::before { content: ''; width: 10px; height: 10px; background: var(--gold); flex: none; }
     .site-footer .footer-compare ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
-    .site-footer .footer-compare a { font-size: 0.9rem; color: rgba(247, 243, 236, 0.7); }
+    .site-footer .footer-compare a { font-size: 1rem; color: rgba(247, 243, 236, 0.7); }
     .site-footer .footer-compare a:hover { color: rgba(247, 243, 236, 0.95); }
-    .site-footer .footer-bottom { max-width: 1080px; margin: 36px auto 0; padding-top: 20px; border-top: 1px solid rgba(247, 243, 236, 0.12); font-size: 0.8rem; text-align: left; }
+    .site-footer .footer-bottom { max-width: 1080px; margin: 36px auto 0; padding-top: 20px; border-top: 1px solid rgba(247, 243, 236, 0.12); font-size: 0.8125rem; text-align: left; }
     @media (max-width: 768px) {
       footer.site-footer { padding: 44px 24px 28px; text-align: left; }
       .site-footer .footer-grid { grid-template-columns: 1fr; gap: 36px; }
@@ -880,7 +863,7 @@
       <a href="#pricing">Pricing</a>
       <a href="#founder">About</a>
     </div>
-    <a href="#contact" class="btn-nav" data-umami-event="nav-book-call">Book a Call</a>
+    <a href="#contact" class="btn-nav" data-umami-event="nav-book-call">Book a <span class="nav-long">Discovery </span>Call</a>
     <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-menu" aria-label="Menu">
       <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
@@ -892,14 +875,12 @@
 <!-- HERO -->
 <section class="hero">
   <div class="hero-inner">
-    <span class="hero-eyebrow">Tampa Bay's AI Implementation Partner</span>
-    <h1>AI That <em>Finally</em> Works<br>For Your Business</h1>
+    <h1>AI That Finally Works<br>For Your Business</h1>
     <p class="hero-sub">We build, train, and maintain AI agents for Tampa Bay businesses and beyond. You get more time, more revenue, and zero tech headaches. We handle everything else.</p>
     <div class="hero-actions">
-      <a href="#contact" class="btn-primary" data-umami-event="hero-book-call">Book a Free Discovery Call</a>
+      <a href="#contact" class="btn-primary" data-umami-event="hero-book-call">Book a Discovery Call</a>
       <a href="#how" class="btn-secondary">See How It Works</a>
     </div>
-    <p class="hero-trust">Trusted by Tampa Bay businesses · No long-term contracts</p>
   </div>
 </section>
 
@@ -917,8 +898,7 @@
   <div class="section-inner">
     <div class="problem-layout">
       <div>
-        <span class="section-label">The Problem</span>
-        <h2>Every AI tool promises to save you time</h2>
+        <h2>Why haven't AI tools saved your business time?</h2>
         <p class="lead">Most just add more complexity. The real issue isn't finding the right software - it's having someone who actually knows your business set it up correctly.</p>
         <p class="lead" style="margin-top: 20px;">You've tried the tools. You've watched the YouTube tutorials. You've paid for subscriptions you barely use. There's a better way.</p>
       </div>
@@ -935,8 +915,7 @@
 <!-- HOW IT WORKS (dark section) -->
 <section class="how-it-works" id="how">
   <div class="section-inner">
-    <span class="section-label">The Process</span>
-    <h2>Simple. Transparent. Results-driven.</h2>
+    <h2>Simple, transparent, results-driven</h2>
     <p class="lead">Three phases. No jargon. No 6-month implementation timelines. Most clients are operational within 30 days.</p>
     <div class="steps">
       <div class="step">
@@ -963,7 +942,6 @@
 <!-- WHO IT'S FOR -->
 <section class="who">
   <div class="section-inner">
-    <span class="section-label">Who We Work With</span>
     <h2>Built for Tampa Bay businesses<br>that are serious about growth</h2>
     <p class="lead">We work best with owner-operated businesses who are ready to reclaim their time - not chase the latest tech trend.</p>
     <div class="who-grid">
@@ -993,7 +971,6 @@
 <!-- RESULTS -->
 <section class="results">
   <div class="section-inner">
-    <span class="section-label">Real Results</span>
     <h2>What happens when AI is done right</h2>
     <p class="lead" style="margin: 0 auto;">Examples from actual Cross The Bridge clients in Tampa Bay.</p>
     <div class="results-grid">
@@ -1016,8 +993,7 @@
 <!-- TESTIMONIALS -->
 <section class="testimonials" id="testimonials">
   <div class="section-inner">
-    <span class="section-label">In Their Words</span>
-    <h2>Hear it from the people who hired us.</h2>
+    <h2>Hear it from the people who hired us</h2>
     <p class="lead" style="margin: 0 auto;">Verified feedback from Cross The Bridge clients.</p>
     <div class="testimonials-grid">
       <div class="testimonial-card">
@@ -1060,12 +1036,10 @@
 <!-- PRICING -->
 <section class="offer" id="pricing">
   <div class="section-inner" style="text-align:center;">
-    <span class="section-label">Investment</span>
-    <h2>Transparent pricing.<br>No surprises.</h2>
+    <h2>Transparent pricing,<br>no surprises</h2>
     <p class="lead" style="margin: 0 auto;">Two ways to work together. Start with the audit. Stay for the concierge.</p>
     <div class="pricing-grid">
       <div class="pricing-card">
-        <span class="pricing-tag">Start Here</span>
         <h3>Discovery &amp; AI Audit</h3>
         <div class="pricing-price">$499</div>
         <div class="pricing-period">one time</div>
@@ -1080,7 +1054,6 @@
         <a href="/audit" class="pricing-more" data-umami-event="pricing-audit-details">See what goes into the audit</a>
       </div>
       <div class="pricing-card featured">
-        <span class="pricing-tag">Ongoing</span>
         <h3>AI Concierge</h3>
         <div class="pricing-price">$1,500&ndash;2,000</div>
         <div class="pricing-period">per month &middot; no long-term contract</div>
@@ -1093,7 +1066,7 @@
         <a href="#contact" class="btn-pricing btn-pricing-solid" data-umami-event="pricing-concierge">Book a Discovery Call</a>
       </div>
     </div>
-    <p class="lead" style="margin: 36px auto 0; font-size: 1rem;">Not ready for an audit? <a href="/ai-search-check" style="color: var(--green); font-weight: 600;" data-umami-event="pricing-ai-search-check">Get a free AI search check of your website</a>.</p>
+    <p class="lead" style="margin: 36px auto 0;">Not ready for an audit? <a href="/ai-search-check" style="color: var(--green); font-weight: 600;" data-umami-event="pricing-ai-search-check">Get a free AI search check of your website</a>.</p>
   </div>
 </section>
 
@@ -1126,7 +1099,6 @@
 <!-- NEWSLETTER -->
 <section class="newsletter" id="newsletter">
   <div class="section-inner">
-    <span class="section-label">The Artificial Times</span>
     <h2>One AI briefing, every Monday</h2>
     <p class="lead">Four or five stories on what actually shipped in AI and automation that week. Each one has a verified quote and one hard detail. No hype, no affiliate links.</p>
     <form class="newsletter-form" id="newsletterForm" novalidate>
@@ -1143,11 +1115,10 @@
 <!-- FINAL CTA -->
 <section class="final-cta" id="contact">
   <div class="section-inner">
-    <span class="section-label">Ready to Cross?</span>
     <h2>Let's talk about your business</h2>
     <p class="lead">Free 15-minute discovery call. We'll map your highest-leverage AI opportunities and tell you exactly what's possible - no pitch, no pressure.</p>
-    <a href="https://app.usemotion.com/meet/crossthebridge/intro?d=15" class="btn-primary" style="font-size:1.05rem; padding: 18px 44px;" target="_blank" rel="noopener" data-umami-event="motion-booking">Book Your Free Discovery Call</a>
-    <p style="margin-top: 22px; color: rgba(247,243,236,0.6); font-size: 0.95rem;">Rather write first? Email <!--email_off--><a href="mailto:wesley@crossthebridge.io" style="color: var(--gold-light);" data-umami-event="final-cta-email">wesley@crossthebridge.io</a><!--/email_off-->.</p>
+    <a href="https://app.usemotion.com/meet/crossthebridge/intro?d=15" class="btn-primary" style="padding: 18px 44px;" target="_blank" rel="noopener" data-umami-event="motion-booking">Book a Discovery Call</a>
+    <p style="margin-top: 22px; color: rgba(247,243,236,0.7); font-size: 1.0625rem;">Rather write first? Email <!--email_off--><a href="mailto:wesley@crossthebridge.io" style="color: var(--gold-light);" data-umami-event="final-cta-email">wesley@crossthebridge.io</a><!--/email_off-->.</p>
 
 
   </div>
